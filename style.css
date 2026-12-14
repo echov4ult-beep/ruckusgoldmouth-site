@@ -76,3 +76,11 @@ h1,h2,h3,p{margin:0}h1,h2,.stats strong{font-family:var(--display);font-weight:8
   .channels .bar{flex-wrap:wrap;gap:8px 14px;font-size:.86rem}
   .channels .bar>span{display:none}
 }
+
+.hero .actions{flex-wrap:wrap;gap:14px}
+.hero .dash{background:var(--pink)}
+.hero .textlink{margin-right:auto}
+@media(max-width:520px){
+  .hero .actions{gap:12px 8px}
+  .hero .pill{padding:12px 10px;gap:5px}
+}
